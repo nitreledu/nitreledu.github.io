@@ -5,6 +5,7 @@
 <meta name="description" content="NITREL Educational Institute - Teachers">
 <title>Teachers | NITREL Educational Institute</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styleT.css">
 </head>
 <body>
 <div class="site-top">
@@ -16,16 +17,50 @@
 </div>
 <main><section class="page-banner"><div><span class="eyebrow">NITREL / TEACHERS</span><h1>Teachers</h1><p>Education • Knowledge • Success</p></div><div class="banner-mark" aria-hidden="true">02</div></section>
         <section class="content-section page-content">
-<!-- ORIGINAL TEACHERS PAGE CODE SHOULD BE KEPT HERE AS COMMENTS -->
-<div class="construction">
-<div class="icon">🚧</div>
-<div class="badge">UNDER CONSTRUCTION</div>
-<h2 data-en="Coming Soon!" data-si="ළඟදීම!" data-ta="விரைவில்!">Coming Soon!</h2>
-<p data-en="We are currently working on this page. Please check back soon." data-si="මෙම පිටුවේ වැඩ කටයුතු සිදු කරමින් පවතී. පසුව නැවත පැමිණෙන්න." data-ta="இந்தப் பக்கத்தில் பணிகள் நடைபெற்று வருகின்றன. மீண்டும் பார்வையிடவும்.">
-          We are currently working on this page. Please check back soon.
-        </p>
+
+          <!-- ORIGINAL TEACHERS PAGE CODE SHOULD BE KEPT HERE AS COMMENTS -->
+
+<div class="teacher-filters">
+  <label>Grade
+    <select id="fGrade">
+      <option value="">All Grades</option>
+      <option>5</option>
+      <option>6</option>
+      <option>7</option>
+      <option>8</option>
+      <option>9</option>
+      <option>10</option>
+      <option>11</option>
+      <option>12</option>
+      <option>13</option>
+    </select>
+  </label>
+  <label>Subject
+    <select id="fSubject">
+      <option value="">All Subjects</option>
+      <option>Scolarship</option>
+      <option>Mathematics</option>
+      <option>Sinhala</option>
+      <option>English</option>
+      <option>ICT</option>
+      <option>Sinhala Lit</option>
+      <option>Commerce</option>
+    </select>
+  </label>
+  <label>Medium
+    <select id="fMedium">
+      <option value="">All Mediums</option>
+      <option>English</option><option>Sinhala</option><option>Tamil</option>
+    </select>
+  </label>
+  <button type="button" id="fReset">Reset</button>
 </div>
+
+<p class="teacher-count" id="teacherCount" aria-live="polite"></p>
+<div class="teacher-grid" id="teacherGrid"></div>
+<p class="teacher-empty" id="teacherEmpty" hidden>No teachers match your filters.</p>
 </section></main>
 <footer class="site-footer"><div class="footer-brand"><strong>NITREL</strong><span>EDUCATIONAL INSTITUTE</span></div><p>Education • Knowledge • Success</p><small>© <span id="year"></span> NITREL Educational Institute. All Rights Reserved.</small></footer>
 <script src="script.js"></script>
+<script src="scriptT.js"></script>
 </body></html>

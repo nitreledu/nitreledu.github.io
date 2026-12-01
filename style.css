@@ -299,13 +299,19 @@ main{
     text-align:center
 }
 .timetable th{
-    background:var(--blue);color:#fff
+    background:var(--blue);
+    color:#fff;
+    position:sticky;
+    top:80px;               /* height of the logo bar */
+    z-index:10;
+    box-shadow:0 2px 0 #dce3eb  /* keeps the border visible while sticky */
 }
+
 .timetable tr:nth-child(even) td{
     background:#f6f8fb
 }
 .page-content:has(.timetable){
-    overflow-x:auto
+    overflow:visible
 }
 .site-footer{
     background:#0b1d34;
