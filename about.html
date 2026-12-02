@@ -5,18 +5,53 @@
 <meta name="description" content="NITREL Educational Institute - About Us">
 <title>About Us | NITREL Educational Institute</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styleAbt.css">
 </head>
 <body>
 <div class="site-top">
 <header class="site-header">
-  <a class="brand" href="index.html"><img class="brand-logo" src="NITREL_Logo.png" alt="NITREL Educational Institute logo"><span><strong>NITREL</strong><small>EDUCATIONAL INSTITUTE</small></span></a>
-  <div class="header-right"><span class="tagline">Education • Knowledge • Success</span><select id="language" class="language-select" aria-label="Select language"><option value="en">English</option><option value="si">සිංහල</option><option value="ta">தமிழ்</option></select><button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button></div>
+  <a class="brand" href="index.html">
+    <img class="brand-logo" src="NITREL_Logo.png" alt="NITREL Educational Institute logo">
+    <span>
+      <strong>NITREL</strong>
+      <small>EDUCATIONAL INSTITUTE</small>
+    </span>
+  </a>
+  <div class="header-right">
+    <span class="tagline">Education • Knowledge • Success</span>
+    <select id="language" class="language-select" aria-label="Select language">
+      <option value="en">English</option>
+      <option value="si">සිංහල</option>
+      <option value="ta">தமிழ்</option>
+    </select>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  </div>
 </header>
-<nav class="main-nav" id="mainNav"><a class="nav-link" href="index.html" data-en="Home" data-si="මුල් පිටුව" data-ta="முகப்பு">Home</a><a class="nav-link" href="classes.html" data-en="Classes" data-si="පන්ති" data-ta="வகுப்புகள்">Classes</a><a class="nav-link" href="teachers.html" data-en="Teachers" data-si="ගුරුවරුන්" data-ta="ஆசிரியர்கள்">Teachers</a><a class="nav-link" href="timetable.html" data-en="Time Table" data-si="කාලසටහන" data-ta="கால அட்டவணை">Time Table</a><a class="nav-link" href="fees.html" data-en="Fees" data-si="ගාස්තු" data-ta="கட்டணம்">Fees</a><a class="nav-link active" href="about.html" data-en="About Us" data-si="අප ගැන" data-ta="எங்களைப் பற்றி">About Us</a><a class="nav-link" href="contact.html" data-en="Contact" data-si="සම්බන්ධ වන්න" data-ta="தொடர்பு">Contact</a></nav>
+
+<nav class="main-nav" id="mainNav">
+  <a class="nav-link" href="index.html" data-en="Home" data-si="මුල් පිටුව" data-ta="முகப்பு">Home</a>
+  <a class="nav-link" href="classes.html" data-en="Classes" data-si="පන්ති" data-ta="வகுப்புகள்">Classes</a>
+  <a class="nav-link" href="teachers.html" data-en="Teachers" data-si="ගුරුවරුන්" data-ta="ஆசிரியர்கள்">Teachers</a>
+  <a class="nav-link" href="timetable.html" data-en="Time Table" data-si="කාලසටහන" data-ta="கால அட்டவணை">Time Table</a>
+  <a class="nav-link" href="fees.html" data-en="Fees" data-si="ගාස්තු" data-ta="கட்டணம்">Fees</a>
+  <a class="nav-link active" href="about.html" data-en="About Us" data-si="අප ගැන" data-ta="எங்களைப் பற்றி">About Us</a>
+  <a class="nav-link" href="contact.html" data-en="Contact" data-si="සම්බන්ධ වන්න" data-ta="தொடர்பு">Contact</a>
+</nav>
 </div>
-<main><section class="page-banner"><div><span class="eyebrow">NITREL / ABOUT US</span><h1>About Us</h1><p>Education • Knowledge • Success</p></div><div class="banner-mark" aria-hidden="true">05</div></section>
-        <section class="content-section page-content">
+
+<main>
+  <section class="page-banner">
+    <div>
+      <span class="eyebrow">NITREL / ABOUT US</span>
+      <h1>About Us</h1>
+      <p>Education • Knowledge • Success</p>
+    </div>
+    <div class="banner-mark" aria-hidden="true">05</div>
+  </section>
+  <section class="content-section page-content">
+
 <!-- ORIGINAL ABOUT PAGE CODE SHOULD BE KEPT HERE AS COMMENTS -->
+ <!--
 <div class="construction">
 <div class="icon">🚧</div>
 <div class="badge">UNDER CONSTRUCTION</div>
@@ -25,7 +60,140 @@
           We are currently working on this page. Please check back soon.
         </p>
 </div>
-</section></main>
-<footer class="site-footer"><div class="footer-brand"><strong>NITREL</strong><span>EDUCATIONAL INSTITUTE</span></div><p>Education • Knowledge • Success</p><small>© <span id="year"></span> NITREL Educational Institute. All Rights Reserved.</small></footer>
+-->
+
+<!--The content-->
+<!-- about.html : replace everything inside <main> ... </main> with this -->
+<section class="page-banner">
+  <div>
+    <span class="eyebrow">NITREL / ABOUT US</span>
+    <h1 data-en="About Us" data-si="අප ගැන" data-ta="எங்களைப் பற்றி">About Us</h1>
+    <p>Education • Knowledge • Success</p>
+  </div>
+  <div class="banner-mark" aria-hidden="true">05</div>
+</section>
+
+<section class="content-section page-content about">
+
+  <!-- 1. Intro: statement + institute photo -->
+  <div class="about-hero">
+    <div>
+      <h2 class="about-headline" data-en="Learning that builds confidence." data-si="විශ්වාසය ගොඩනඟන ඉගෙනීම." data-ta="நம்பிக்கையை வளர்க்கும் கற்றல்.">Learning that builds confidence.</h2>
+      <p class="about-lead"
+         data-en="NITREL Educational Institute is a learning centre dedicated to helping students grow in knowledge and achieve success. With experienced teachers and well-planned classes, we support students from Grade 6 to Advanced Level."
+         data-si="NITREL අධ්‍යාපන ආයතනය යනු සිසුන්ට දැනුම ලබා ගැනීමටත් සාර්ථකත්වය අත්පත් කර ගැනීමටත් සහාය වන ඉගෙනුම් මධ්‍යස්ථානයකි. පළපුරුදු ගුරුවරුන් සහ හොඳින් සැලසුම් කළ පන්ති මගින් අපි 6 ශ්‍රේණියේ සිට උසස් පෙළ දක්වා සිසුන්ට සහාය වෙමු."
+         data-ta="NITREL கல்வி நிறுவனம் மாணவர்கள் அறிவில் வளரவும் வெற்றி பெறவும் உதவும் ஒரு கற்றல் மையமாகும். அனுபவமிக்க ஆசிரியர்கள் மற்றும் நன்கு திட்டமிடப்பட்ட வகுப்புகளுடன், 6ஆம் தரம் முதல் உயர்தரம் வரை மாணவர்களுக்கு நாங்கள் ஆதரவளிக்கிறோம்.">NITREL Educational Institute is a learning centre dedicated to helping students grow in knowledge and achieve success. With experienced teachers and well-planned classes, we support students from Grade 6 to Advanced Level.</p>
+    </div>
+    <!-- Put your photo at img/about/institute.jpg. If the file is missing, the placeholder shows. -->
+    <div class="about-photo">
+      <span class="about-photo-ph">Institute photo</span>
+      <img src="img/about/institute.jpg" alt="Students learning at NITREL Educational Institute" onerror="this.remove()">
+    </div>
+  </div>
+
+  <!-- 2. Numbers (sample figures: replace with real ones) -->
+  <div class="about-numbers">
+    <div class="about-num"><strong data-count="1" data-suffix="+">1+</strong><span data-en="Years of Experience" data-si="වසරක පළපුරුද්ද" data-ta="ஆண்டுகள் அனுபவம்">Years of Experience</span></div>
+    <div class="about-num"><strong data-count="100" data-suffix="+">100+</strong><span data-en="Students" data-si="සිසුන්" data-ta="மாணவர்கள்">Students</span></div>
+    <div class="about-num"><strong data-count="25" data-suffix="+">5+</strong><span data-en="Teachers" data-si="ගුරුවරුන්" data-ta="ஆசிரியர்கள்">Teachers</span></div>
+    <div class="about-num"><strong data-count="12" data-suffix="">12</strong><span data-en="Subjects" data-si="විෂයන්" data-ta="பாடங்கள்">Subjects</span></div>
+  </div>
+
+  <!-- 3. The three words of the tagline -->
+  <div class="about-pillars">
+    <div class="about-pillar">
+      <h3 data-en="Education" data-si="අධ්‍යාපනය" data-ta="கல்வி">Education</h3>
+      <p data-en="Structured classes for Grade 6 to Advanced Level." data-si="6 ශ්‍රේණියේ සිට උසස් පෙළ දක්වා ව්‍යුහගත පන්ති." data-ta="6ஆம் தரம் முதல் உயர்தரம் வரை ஒழுங்கமைக்கப்பட்ட வகுப்புகள்.">Structured classes for Grade 6 to Advanced Level.</p>
+    </div>
+    <div class="about-pillar">
+      <h3 data-en="Knowledge" data-si="දැනුම" data-ta="அறிவு">Knowledge</h3>
+      <p data-en="Experienced teachers who explain clearly." data-si="පැහැදිලිව උගන්වන පළපුරුදු ගුරුවරුන්." data-ta="தெளிவாக விளக்கும் அனுபவமிக்க ஆசிரியர்கள்.">Experienced teachers who explain clearly.</p>
+    </div>
+    <div class="about-pillar">
+      <h3 data-en="Success" data-si="සාර්ථකත්වය" data-ta="வெற்றி">Success</h3>
+      <p data-en="Regular tests and feedback that show progress." data-si="ප්‍රගතිය පෙන්වන නිතිපතා පරීක්ෂණ සහ ප්‍රතිපෝෂණ." data-ta="முன்னேற்றத்தைக் காட்டும் வழக்கமான தேர்வுகளும் கருத்துக்களும்.">Regular tests and feedback that show progress.</p>
+    </div>
+  </div>
+
+  <!-- 4. Mission & vision -->
+  <div class="about-mv">
+    <div>
+      <h3 data-en="Our Mission" data-si="අපගේ මෙහෙවර" data-ta="எங்கள் நோக்கம்">Our Mission</h3>
+      <p data-en="To give every student quality education, clear guidance and the confidence to succeed."
+         data-si="සෑම සිසුවෙකුටම උසස් තත්ත්වයේ අධ්‍යාපනයක්, පැහැදිලි මග පෙන්වීමක් සහ සාර්ථක වීමට අවශ්‍ය විශ්වාසයක් ලබා දීම."
+         data-ta="ஒவ்வொரு மாணவருக்கும் தரமான கல்வி, தெளிவான வழிகாட்டல் மற்றும் வெற்றி பெறும் நம்பிக்கையை வழங்குதல்.">To give every student quality education, clear guidance and the confidence to succeed.</p>
+    </div>
+    <div>
+      <h3 data-en="Our Vision" data-si="අපගේ දැක්ම" data-ta="எங்கள் தொலைநோக்கு">Our Vision</h3>
+      <p data-en="To be a trusted centre of learning where knowledge builds a successful future."
+         data-si="දැනුම මගින් සාර්ථක අනාගතයක් ගොඩනඟන විශ්වාසදායක ඉගෙනුම් මධ්‍යස්ථානයක් වීම."
+         data-ta="அறிவின் மூலம் வெற்றிகரமான எதிர்காலத்தை உருவாக்கும் நம்பிக்கைக்குரிய கற்றல் மையமாக இருத்தல்.">To be a trusted centre of learning where knowledge builds a successful future.</p>
+    </div>
+  </div>
+
+  <!-- 5. Why families choose NITREL -->
+  <h2 class="about-h2" data-en="Why families choose NITREL" data-si="දෙමාපියන් NITREL තෝරන්නේ ඇයි" data-ta="குடும்பங்கள் ஏன் NITREL ஐத் தேர்ந்தெடுக்கின்றன">Why families choose NITREL</h2>
+  <div class="about-why">
+    <div>
+      <h3 data-en="Experienced Teachers" data-si="පළපුරුදු ගුරුවරුන්" data-ta="அனுபவமிக்க ஆசிரியர்கள்">Experienced Teachers</h3>
+      <p data-en="Qualified teachers with proven results." data-si="ඔප්පු කළ ප්‍රතිඵල සහිත සුදුසුකම් ලත් ගුරුවරුන්." data-ta="நிரூபிக்கப்பட்ட முடிவுகளைக் கொண்ட தகுதிவாய்ந்த ஆசிரியர்கள்.">Qualified teachers with proven results.</p>
+    </div>
+    <div>
+      <h3 data-en="Three Mediums" data-si="මාධ්‍ය තුනක්" data-ta="மூன்று மொழிகள்">Three Mediums</h3>
+      <p data-en="Classes in Sinhala, Tamil and English." data-si="සිංහල, දෙමළ සහ ඉංග්‍රීසි මාධ්‍යයෙන් පන්ති." data-ta="சிங்களம், தமிழ், ஆங்கிலம் ஆகிய மொழிகளில் வகுப்புகள்.">Classes in Sinhala, Tamil and English.</p>
+    </div>
+    <div>
+      <h3 data-en="Small Class Groups" data-si="කුඩා පන්ති කණ්ඩායම්" data-ta="சிறிய வகுப்புக் குழுக்கள்">Small Class Groups</h3>
+      <p data-en="Personal attention for every student." data-si="සෑම සිසුවෙකුටම පෞද්ගලික අවධානය." data-ta="ஒவ்வொரு மாணவருக்கும் தனிப்பட்ட கவனம்.">Personal attention for every student.</p>
+    </div>
+    <div>
+      <h3 data-en="Progress Tracking" data-si="ප්‍රගතිය නිරීක්ෂණය" data-ta="முன்னேற்றக் கண்காணிப்பு">Progress Tracking</h3>
+      <p data-en="Tests and feedback to keep parents informed." data-si="දෙමාපියන් දැනුවත් කිරීමට පරීක්ෂණ සහ ප්‍රතිපෝෂණ." data-ta="பெற்றோருக்குத் தெரிவிக்க தேர்வுகளும் கருத்துக்களும்.">Tests and feedback to keep parents informed.</p>
+    </div>
+  </div>
+
+  <!-- 6. How to join (a real sequence, so the numbers mean something) -->
+  <h2 class="about-h2" data-en="How to join" data-si="එක්වන ආකාරය" data-ta="இணைவது எப்படி">How to join</h2>
+  <ol class="about-steps">
+    <li><b>1</b><span data-en="Pick your class" data-si="ඔබේ පන්තිය තෝරන්න" data-ta="உங்கள் வகுப்பைத் தேர்ந்தெடுங்கள்">Pick your class</span></li>
+    <li><b>2</b><span data-en="Talk to us" data-si="අපට කතා කරන්න" data-ta="எங்களுடன் பேசுங்கள்">Talk to us</span></li>
+    <li><b>3</b><span data-en="Register" data-si="ලියාපදිංචි වන්න" data-ta="பதிவு செய்யுங்கள்">Register</span></li>
+    <li><b>4</b><span data-en="Start learning" data-si="ඉගෙනීම අරඹන්න" data-ta="கற்கத் தொடங்குங்கள்">Start learning</span></li>
+  </ol>
+
+  <!-- 7. Call to action -->
+  <div class="about-cta">
+    <h2 data-en="Find the right class for your child." data-si="ඔබේ දරුවාට සුදුසු පන්තිය සොයා ගන්න." data-ta="உங்கள் பிள்ளைக்குப் பொருத்தமான வகுப்பைக் கண்டறியுங்கள்.">Find the right class for your child.</h2>
+    <div class="about-cta-btns">
+      <a class="about-btn" href="classes.html" data-en="Classes" data-si="පන්ති" data-ta="வகுப்புகள்">Classes</a>
+      <a class="about-btn outline" href="contact.html" data-en="Contact" data-si="සම්බන්ධ වන්න" data-ta="தொடர்பு">Contact</a>
+    </div>
+  </div>
+
+</section>
+
+<div class="contact-note">
+  <div>
+    <h3 data-en="Intend to join with NITREL ?" data-si="ඔබටත් නිට්රෙල් ආයතනය හා එක්වීමට අවශ්‍ය ද?" data-ta="உங்களுக்கும் நிட்ரெல் நிறுவனத்துடன் இணைய வேண்டுமா?">Intend to join with NITREL ?</h3>
+    <p data-en="If you'd like to join a teacher's group or need help choosing a class, you can also contact us through the Contact page."
+       data-si="ගුරුවරයෙකුගේ කණ්ඩායමකට එක්වීමට කැමති නම් හෝ පන්තියක් තෝරා ගැනීමට උදව් අවශ්‍ය නම්, සම්බන්ධ වන්න පිටුව හරහා අප හා සම්බන්ධ විය හැක."
+       data-ta="ஆசிரியர் குழுவில் இணைய விரும்பினால் அல்லது வகுப்பைத் தேர்ந்தெடுக்க உதவி தேவைப்பட்டால், தொடர்பு பக்கம் மூலமும் எங்களைத் தொடர்பு கொள்ளலாம்.">If you'd like to join a teacher's group or need help choosing a class, you can also contact us through the Contact page.</p>
+  </div>
+  <a class="contact-note-btn" href="contactT.html" data-en="Contact Us" data-si="අප හා සම්බන්ධ වන්න" data-ta="எங்களைத் தொடர்பு கொள்ளுங்கள்">Contact Us</a>
+</div>
+</section>
+</main>
+
+
+<footer class="site-footer"><div class="footer-brand">
+  <strong>NITREL</strong>
+  <span>EDUCATIONAL INSTITUTE</span>
+</div>
+<p>Education • Knowledge • Success</p>
+<small>
+  © <span id="year"></span> NITREL Educational Institute. All Rights Reserved.
+</small>
+</footer>
 <script src="script.js"></script>
+<script src="scriptAbt.js"></script>
 </body></html>

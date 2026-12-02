@@ -1,0 +1,73 @@
+/* ===== contactT.html: Join as a teacher =====
+   Load after style.css. Inherits your site font; uses --primary if defined. */
+.jt{--jt-navy:var(--primary,#1e3a8a);--jt-gold:#f2b705;--jt-ink:#1f2937;--jt-muted:#475569;--jt-line:#d5deec}
+
+/* intro */
+.jt-intro{margin-bottom:30px}
+.jt-headline{margin:0 0 14px;max-width:20ch;font-size:clamp(2rem,4.4vw,3rem);line-height:1.12;font-weight:800;letter-spacing:-.01em;color:var(--jt-navy)}
+.jt-lead{margin:0;max-width:58ch;font-size:1.05rem;line-height:1.75;color:var(--jt-muted)}
+
+/* steps */
+.jt-steps{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.jt-steps li{position:relative;display:flex;flex-direction:column;gap:12px;padding-right:14px}
+.jt-steps b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--jt-gold);color:var(--jt-ink);font-size:1rem}
+.jt-steps li:not(:last-child)::after{content:"";position:absolute;top:19px;left:52px;right:6px;height:2px;background:var(--jt-line)}
+.jt-steps span{font-weight:700;color:var(--jt-ink)}
+
+/* layout */
+.jt-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,56px);align-items:start;margin-bottom:44px}
+
+/* left column */
+.jt-h3{margin:0 0 10px;font-size:1.3rem;color:var(--jt-navy)}
+.jt-looks{margin-bottom:34px}
+.jt-looks>div,.jt-row{padding:15px 0;border-top:1px solid var(--jt-line)}
+.jt-looks>div:last-child,.jt-details .jt-row:last-child{border-bottom:1px solid var(--jt-line)}
+.jt-looks h4{margin:0 0 4px;font-size:1rem;color:var(--jt-ink)}
+.jt-looks p{margin:0;line-height:1.6;color:var(--jt-muted)}
+.jt-row{display:grid;grid-template-columns:110px 1fr;gap:6px 14px}
+.jt-row h4{margin:0;font-size:.95rem;color:var(--jt-navy)}
+.jt-row p{margin:0;line-height:1.65;color:var(--jt-muted)}
+.jt-row a{color:var(--jt-ink);font-weight:600;text-decoration:none}
+.jt-row a:hover{text-decoration:underline}
+
+/* form (right): the one bold element */
+.jt-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--jt-navy);color:#fff;border-radius:24px;padding:clamp(22px,4vw,38px)}
+.jt-form h3{grid-column:1 / -1;margin:0 0 2px;padding-top:14px;border-top:3px solid var(--jt-gold);font-size:1.5rem}
+.jt-form label{display:flex;flex-direction:column;gap:6px;font-size:.85rem;font-weight:700}
+.jt-form .full{grid-column:1 / -1}
+.jt-form input[type=text],.jt-form input[type=tel],.jt-form input[type=email],.jt-form select,.jt-form textarea{width:100%;padding:11px 12px;border:0;border-radius:10px;font:inherit;font-weight:400;background:#fff;color:var(--jt-ink);min-width:0;box-sizing:border-box}
+.jt-form input:focus-visible,.jt-form select:focus-visible,.jt-form textarea:focus-visible{outline:3px solid var(--jt-gold);outline-offset:2px}
+
+/* checkbox chips */
+.jt-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.jt-form legend{padding:0;margin-bottom:8px;font-size:.85rem;font-weight:700}
+.jt-chips{display:flex;flex-wrap:wrap;gap:8px}
+.jt-chip{position:relative;display:inline-block !important;cursor:pointer}
+.jt-chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.jt-chip span{display:block;min-width:42px;padding:8px 14px;border:2px solid rgba(255,255,255,.55);border-radius:999px;text-align:center;font-weight:700;font-size:.9rem;color:#fff}
+.jt-chip input:checked+span{background:var(--jt-gold);border-color:var(--jt-gold);color:var(--jt-ink)}
+.jt-chip input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+
+.jt-error{grid-column:1 / -1;margin:0;color:#fecaca;font-size:.88rem}
+.jt-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.jt-send{padding:12px 26px;border:2px solid var(--jt-gold);border-radius:999px;background:var(--jt-gold);color:var(--jt-ink);font:inherit;font-weight:800;cursor:pointer}
+.jt-send.ghost{background:transparent;color:#fff;border-color:#fff}
+.jt-send:hover{background:#fff;border-color:#fff;color:var(--jt-ink)}
+.jt-send:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.jt-hint{margin:0;font-size:.82rem;color:rgba(255,255,255,.8)}
+
+/* back to browsing */
+.jt-more{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;border-top:1px solid var(--jt-line);padding-top:22px;color:var(--jt-muted)}
+.jt-more a{font-weight:700;color:var(--jt-navy)}
+
+/* responsive */
+@media (max-width:820px){
+  .jt-layout{grid-template-columns:1fr}
+  .jt-steps{grid-template-columns:1fr;gap:16px}
+  .jt-steps li{flex-direction:row;align-items:center}
+  .jt-steps li::after{display:none}
+}
+@media (max-width:560px){
+  .jt-form{grid-template-columns:1fr}
+  .jt-row{grid-template-columns:1fr}
+}

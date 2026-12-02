@@ -5,6 +5,7 @@
 <meta name="description" content="NITREL Educational Institute - Contact">
 <title>Contact | NITREL Educational Institute</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styleCont.css">
 </head>
 <body>
 <div class="site-top">
@@ -17,6 +18,8 @@
 <main><section class="page-banner"><div><span class="eyebrow">NITREL / CONTACT</span><h1>Contact</h1><p>Education • Knowledge • Success</p></div><div class="banner-mark" aria-hidden="true">06</div></section>
         <section class="content-section page-content">
 <!-- ORIGINAL CONTACT PAGE CODE SHOULD BE KEPT HERE AS COMMENTS -->
+
+<!--
 <div class="construction">
 <div class="icon">🚧</div>
 <div class="badge">UNDER CONSTRUCTION</div>
@@ -25,7 +28,82 @@
           We are currently working on this page. Please check back soon.
         </p>
 </div>
+-->
+
+<!-- Content -->
+<!-- contact.html : replace everything inside <main> ... </main> with this -->
+<section class="page-banner"><div><span class="eyebrow">NITREL / CONTACT</span><h1 data-en="Contact" data-si="සම්බන්ධ වන්න" data-ta="தொடர்பு">Contact</h1><p>Education • Knowledge • Success</p></div><div class="banner-mark" aria-hidden="true">06</div></section>
+
+<section class="content-section page-content">
+
+  <h2 class="ab-title" data-en="Get In Touch" data-si="අප හා සම්බන්ධ වන්න" data-ta="தொடர்பு கொள்ளுங்கள்">Get In Touch</h2>
+  <p class="ab-intro"
+     data-en="Have a question about classes, fees or admissions? Call us, message us on WhatsApp or send us a note below."
+     data-si="පන්ති, ගාස්තු හෝ ඇතුළත් වීම් ගැන ප්‍රශ්නයක් තිබේද? අපට අමතන්න, WhatsApp කරන්න හෝ පහත පණිවිඩයක් එවන්න."
+     data-ta="வகுப்புகள், கட்டணம் அல்லது சேர்க்கை பற்றி கேள்வி உள்ளதா? எங்களை அழையுங்கள், WhatsApp செய்யுங்கள் அல்லது கீழே செய்தி அனுப்புங்கள்.">Have a question about classes, fees or admissions? Call us, message us on WhatsApp or send us a note below.</p>
+
+  <div class="ct-layout">
+
+    <!-- LEFT: contact details (sample data: replace with your real details) -->
+    <div class="ct-info">
+      <div class="ct-item">
+        <span class="ct-icon">📍</span>
+        <div><h4 data-en="Address" data-si="ලිපිනය" data-ta="முகவரி">Address</h4>
+        <p>Koggala Kade Junction,Wakwella Road,<br>Galle, Sri Lanka</p></div>
+      </div>
+      <div class="ct-item">
+        <span class="ct-icon">📞</span>
+        <div><h4 data-en="Phone" data-si="දුරකථන" data-ta="தொலைபேசி">Phone</h4>
+        <p><a href="tel:+94775273037">+94 77 527 3037</a><br><a href="tel:+94775273037">+94 77 527 3037</a></p></div>
+      </div>
+      <div class="ct-item">
+        <span class="ct-icon">💬</span>
+        <div><h4>WhatsApp</h4>
+        <p><a href="https://wa.me/0775273037" target="_blank" rel="noopener">+94 77 527 3037</a></p></div>
+      </div>
+      <div class="ct-item">
+        <span class="ct-icon">✉️</span>
+        <div><h4 data-en="Email" data-si="විද්‍යුත් තැපෑල" data-ta="மின்னஞ்சல்">Email</h4>
+        <p><a href="netreleducationalinstitute@gmail.com">netreleducationalinstitute@gmail.com</a></p></div>
+      </div>
+      <div class="ct-item">
+        <span class="ct-icon">🕒</span>
+        <div><h4 data-en="Opening Hours" data-si="විවෘත වේලාවන්" data-ta="திறந்திருக்கும் நேரம்">Opening Hours</h4>
+        <p><span data-en="Weekdays" data-si="සතියේ දින" data-ta="வார நாட்கள்">Weekdays</span>: 8:00 AM – 9:00 PM<br>
+           <span data-en="Weekends" data-si="සති අන්තය" data-ta="வார இறுதி">Weekends</span>: 8:00 AM – 9:00 PM</p></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: message form (opens WhatsApp with the details filled in) -->
+    <form class="ct-form" id="contactForm" novalidate>
+      <label><span data-en="Name" data-si="නම" data-ta="பெயர்">Name</span>
+        <input type="text" id="cfName" required autocomplete="name"></label>
+      <label><span data-en="Phone Number" data-si="දුරකථන අංකය" data-ta="தொலைபேசி எண்">Phone Number</span>
+        <input type="tel" id="cfPhone" required autocomplete="tel"></label>
+      <label><span data-en="Grade" data-si="ශ්‍රේණිය" data-ta="தரம்">Grade</span>
+        <select id="cfGrade">
+          <option value="">—</option>
+          <option>5</option>
+          <option>6</option><option>7</option><option>8</option><option>9</option>
+          <option>10</option><option>11</option><option>12</option><option>13</option>
+        </select></label>
+      <label><span data-en="Message" data-si="පණිවිඩය" data-ta="செய்தி">Message</span>
+        <textarea id="cfMessage" rows="4" required></textarea></label>
+      <p class="ct-error" id="cfError" hidden></p>
+      <button type="submit" class="ab-btn" data-en="Send via WhatsApp" data-si="WhatsApp හරහා යවන්න" data-ta="WhatsApp மூலம் அனுப்பு">Send via WhatsApp</button>
+    </form>
+  </div>
+
+  <!-- Map: paste your Google Maps embed <iframe> here -->
+  <div class="ct-map">
+    <!-- <iframe src="PASTE_GOOGLE_MAPS_EMBED_URL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe> -->
+    <span>🗺️ Map goes here</span>
+  </div>
+
+</section>
+
 </section></main>
 <footer class="site-footer"><div class="footer-brand"><strong>NITREL</strong><span>EDUCATIONAL INSTITUTE</span></div><p>Education • Knowledge • Success</p><small>© <span id="year"></span> NITREL Educational Institute. All Rights Reserved.</small></footer>
 <script src="script.js"></script>
+<script src="scriptCont.js"></script>
 </body></html>

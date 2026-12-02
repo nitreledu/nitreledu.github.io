@@ -1,0 +1,80 @@
+/* ===== About page (append to style.css) =====
+   Inherits your site font. Colours use --primary if your theme defines it. */
+.about{--ab-navy:var(--primary,#1e3a8a);--ab-gold:#f2b705;--ab-ink:#1f2937;--ab-muted:#475569;--ab-line:#d5deec}
+
+/* 1. intro */
+.about-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,56px);align-items:center;margin-bottom:44px}
+.about-headline{margin:0 0 16px;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.1;font-weight:800;color:var(--ab-navy);letter-spacing:-.01em}
+.about-lead{margin:0;max-width:56ch;font-size:1.05rem;line-height:1.75;color:var(--ab-muted)}
+
+.about-photo{position:relative;aspect-ratio:4/3;margin:0 14px 14px 0;border-radius:18px;background:#dbe7fb;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:.9rem}
+.about-photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--ab-gold);border-radius:18px;z-index:-1}
+.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:18px}
+
+/* 2. numbers */
+.about-numbers{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ab-line);border-bottom:1px solid var(--ab-line);margin-bottom:44px}
+.about-num{padding:24px 12px;text-align:center}
+.about-num+.about-num{border-left:1px solid var(--ab-line)}
+.about-num strong{display:block;font-size:clamp(2rem,4vw,2.9rem);line-height:1.1;font-weight:800;color:var(--ab-navy);font-variant-numeric:tabular-nums}
+.about-num span{font-size:.92rem;color:var(--ab-muted)}
+
+/* 3. the three words: the one bold moment */
+.about-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,44px);background:var(--ab-navy);color:#fff;border-radius:24px;padding:clamp(28px,5vw,56px);margin-bottom:48px}
+.about-pillar{border-top:3px solid var(--ab-gold);padding-top:18px}
+.about-pillar h3{margin:0 0 10px;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;font-weight:800}
+.about-pillar p{margin:0;line-height:1.65;color:rgba(255,255,255,.86)}
+
+/* 4. mission & vision */
+.about-mv{display:grid;grid-template-columns:1fr 1fr;margin-bottom:52px}
+.about-mv>div{padding:4px clamp(16px,3vw,36px)}
+.about-mv>div+div{border-left:1px solid var(--ab-line)}
+.about-mv>div:first-child{padding-left:0}
+.about-mv h3{margin:0 0 10px;font-size:1.05rem;color:var(--ab-navy)}
+.about-mv p{margin:0;max-width:34ch;font-size:1.25rem;line-height:1.5;font-weight:600;color:var(--ab-ink)}
+
+/* 5. why */
+.about-h2{margin:0 0 18px;font-size:1.6rem;color:var(--ab-navy)}
+.about-why{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,5vw,56px);margin-bottom:52px}
+.about-why>div{border-top:1px solid var(--ab-line);padding:18px 0 22px}
+.about-why h3{margin:0 0 6px;font-size:1.05rem;color:var(--ab-ink)}
+.about-why p{margin:0;line-height:1.6;color:var(--ab-muted)}
+
+/* 6. steps */
+.about-steps{list-style:none;margin:0 0 52px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.about-steps li{position:relative;display:flex;flex-direction:column;gap:12px;padding-right:14px}
+.about-steps b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ab-gold);color:#1f2937;font-size:1rem}
+.about-steps li:not(:last-child)::after{content:"";position:absolute;top:19px;left:52px;right:6px;height:2px;background:var(--ab-line)}
+.about-steps span{font-weight:700;color:var(--ab-ink)}
+
+/* 7. call to action */
+.about-cta{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;border-top:1px solid var(--ab-line);padding-top:30px}
+.about-cta h2{margin:0;max-width:24ch;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.25;color:var(--ab-navy)}
+.about-cta-btns{display:flex;flex-wrap:wrap;gap:12px}
+.about-btn{display:inline-block;padding:12px 28px;border:2px solid var(--ab-navy);border-radius:999px;background:var(--ab-navy);color:#fff;font:inherit;font-weight:700;text-decoration:none}
+.about-btn.outline{background:transparent;color:var(--ab-navy)}
+.about-btn:hover{background:var(--ab-gold);border-color:var(--ab-gold);color:#1f2937}
+.about-btn:focus-visible{outline:3px solid var(--ab-gold);outline-offset:3px}
+
+/* responsive */
+@media (max-width:820px){
+  .about-hero{grid-template-columns:1fr}
+  .about-numbers{grid-template-columns:1fr 1fr}
+  .about-num:nth-child(odd){border-left:0}
+  .about-num:nth-child(n+3){border-top:1px solid var(--ab-line)}
+  .about-pillars{grid-template-columns:1fr}
+  .about-mv{grid-template-columns:1fr;gap:22px}
+  .about-mv>div,.about-mv>div:first-child{padding:0}
+  .about-mv>div+div{border-left:0;border-top:1px solid var(--ab-line);padding-top:22px}
+  .about-why{grid-template-columns:1fr}
+  .about-steps{grid-template-columns:1fr;gap:18px}
+  .about-steps li{flex-direction:row;align-items:center}
+  .about-steps li::after{display:none}
+}
+
+/* ===== Bottom contact note (append to style.css) ===== */
+.contact-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:36px;padding:clamp(20px,3vw,30px);background:#e4edfb;border-radius:18px}
+.contact-note h3{margin:0 0 6px;font-size:1.2rem;color:var(--primary,#1e3a8a)}
+.contact-note p{margin:0;max-width:56ch;line-height:1.6;color:#475569}
+.contact-note-btn{display:inline-block;padding:11px 26px;border:2px solid var(--primary,#1e3a8a);border-radius:999px;background:var(--primary,#1e3a8a);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.contact-note-btn:hover{background:#f2b705;border-color:#f2b705;color:#1f2937}
+.contact-note-btn:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
