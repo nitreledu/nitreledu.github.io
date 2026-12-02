@@ -5,7 +5,7 @@
 
   // photo: '' => default avatar | cover: '' => default sample cover
   const TEACHERS = [
-    { name: 'Mr. Nuran Nethsara', photo: 'IMG/Teachers/T0001.png', cover: '',
+    { name: 'Mr. Nuran Nethsara', photo: 'IMG/Teachers/T0001.webp', cover: '',
       about: 'Experienced ICT teacher with over 1 years of teaching O/L students.',
       classes: [
         { grade: '6', subject: 'ICT', medium: 'Sinhala', time: 'Sun 1:00 - 3-00 PM' },

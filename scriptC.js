@@ -8,7 +8,7 @@
   const CLASSES = [
     { subject: 'ICT', from: 6, to: 11, mediums: ['Sinhala'],
       schedule: 'Sat & Sun', teacher: 'Mr. Nuran Nethsara',
-      post: { image: '', caption: 'New ICT batch starting soon. Register now!' } },
+      post: { image: 'IMG/POSTs/D0001_ICT.webp', caption: 'New ICT batch starting soon. Register now!' } },
     { subject: 'Sinhala', from: 6, to: 11, mediums: ['Sinhala'],
       schedule: 'Tue', teacher: 'Mr. Manjula Godagamage',
       post: { image: '', caption: '' } },
