@@ -6,19 +6,19 @@
 .teacher-count{margin:0 0 14px;color:#64748b;font-size:.9rem}
 .teacher-empty{text-align:center;padding:30px;color:#64748b}
 
-.teacher-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.teacher-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;align-items:start}
 .teacher-card{background:#fff;border-radius:18px;box-shadow:0 4px 16px rgba(0,0,0,.1);overflow:hidden;display:flex;flex-direction:column}
 
 /* top part: cover + person + name */
-.t-top{position:relative;height:210px;background:linear-gradient(135deg,#1e3a8a,#3b82f6 60%,#93c5fd);background-size:cover;background-position:center}
-.t-top::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6),transparent 60%)}
-.t-photo{position:absolute;left:16px;top:18px;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;background:#e2e8f0;z-index:1}
-.t-name{position:absolute;left:16px;right:16px;bottom:12px;margin:0;color:#fff;font-size:1.15rem;z-index:1}
+.t-top{position:relative;height:260px;overflow:hidden;background:linear-gradient(135deg,#1e3a8a,#3b82f6 60%,#93c5fd);background-size:cover;background-position:center}
+.t-top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(to top,rgba(0,0,0,.75),transparent);z-index:2}
+.t-photo{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:100%;object-fit:contain;object-position:bottom;background:none;border:0;border-radius:0;z-index:1}
+.t-name{position:absolute;left:16px;right:16px;bottom:12px;margin:0;color:#fff;font-size:1.15rem;z-index:3;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 
 /* about box */
 .t-body{padding:16px;display:flex;flex-direction:column;gap:12px;flex:1}
 .t-about h4{margin:0 0 6px;font-size:.95rem}
-.t-about p{margin:0;font-size:.9rem;line-height:1.5;color:#475569}
+.t-about p{margin:0;font-size:.9rem;line-height:1.5;color:#475569;min-height:4.5em}
 .t-tags{display:flex;flex-wrap:wrap;gap:6px}
 .t-tags span{background:#eff6ff;color:#1d4ed8;font-size:.75rem;padding:3px 9px;border-radius:999px}
 

@@ -1,0 +1,31 @@
+/* ===== Classes page (append to style.css) ===== */
+.class-filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.class-filters select,.class-filters button{padding:10px 14px;border:2px solid #111827;border-radius:8px;font:inherit;font-weight:600;background:#fff;min-width:150px;cursor:pointer}
+.class-filters button{min-width:auto}
+.class-count{margin:0 0 14px;color:#64748b;font-size:.9rem}
+.class-empty{text-align:center;padding:30px;color:#64748b}
+
+.class-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start}
+.class-card{background:#fff;border-radius:18px;box-shadow:0 4px 16px rgba(0,0,0,.1);padding:18px;display:flex;flex-direction:column;gap:14px}
+
+/* top: Grade 6-11 / ICT   |   medium + schedule on the right */
+.c-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.c-grade{margin:0;font-size:.95rem;font-weight:600;color:#64748b}
+.c-subject{margin:2px 0 0;font-size:1.6rem;font-weight:800;line-height:1.1}
+.c-meta{text-align:right;font-size:.85rem;color:#475569;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.c-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.c-chips span{background:#eff6ff;color:#1d4ed8;font-size:.75rem;padding:3px 9px;border-radius:999px}
+.c-chips span.match{background:#dcfce7;color:#166534;font-weight:700}
+
+/* big "Post" box (the class post image you share) */
+.c-post{border:2px solid #111827;border-radius:12px;overflow:hidden;background:#f8fafc}
+.c-post img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;background:#f1f5f9}
+.c-post-empty{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#64748b;background:linear-gradient(135deg,#eff6ff,#dbeafe)}
+.c-post-empty strong{font-size:1.4rem;color:#1e3a8a}
+.c-caption{margin:0;padding:10px 12px;font-size:.88rem;color:#475569;border-top:1px solid #e2e8f0;background:#fff}
+
+/* Teacher | Fees  then  Time Table (wide) */
+.c-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c-btn{display:block;text-align:center;padding:11px 12px;border:2px solid #111827;border-radius:8px;background:#fff;color:#111827;text-decoration:none;font-weight:700}
+.c-btn:hover{background:#111827;color:#fff}
+.c-btn.wide{grid-column:1 / -1}

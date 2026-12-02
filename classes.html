@@ -5,6 +5,7 @@
 <meta name="description" content="NITREL Educational Institute - Classes">
 <title>Classes | NITREL Educational Institute</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="styleC.css">
 </head>
 <body>
 <div class="site-top">
@@ -20,7 +21,8 @@
         ORIGINAL CLASSES PAGE CODE:
         Keep your previous classes HTML and related content here as comments.
       -->
-<div class="construction">
+<!--
+      <div class="construction">
 <div class="icon">🚧</div>
 <div class="badge" data-en="UNDER CONSTRUCTION" data-si="වැඩ කටයුතු සිදු වෙමින් පවතී" data-ta="கட்டுமானப் பணிகள் நடைபெறுகின்றன">UNDER CONSTRUCTION</div>
 <h2 data-en="Coming Soon!" data-si="ළඟදීම!" data-ta="விரைவில்!">Coming Soon!</h2>
@@ -28,7 +30,31 @@
           We are currently working on this page. Please check back soon.
         </p>
 </div>
+-->
+<div class="class-filters">
+  <select id="cGrade" aria-label="Grade">
+    <option value="">Grade</option>
+    <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option>
+    <option>10</option><option>11</option><option>12</option><option>13</option>
+  </select>
+  <select id="cSubject" aria-label="Subject">
+    <option value="">Subject</option>
+    <option>Tamil</option>
+    <option>ICT</option><option>Sinhala</option><option>ScolarShip Exam</option>
+    <option>Sinhala Lit</option><option>Commerce</option>
+  </select>
+  <select id="cMedium" aria-label="Medium">
+    <option value="">Medium</option>
+    <option>English</option><option>Sinhala</option><option>Tamil</option>
+  </select>
+  <button type="button" id="cReset">Reset</button>
+</div>
+
+<p class="class-count" id="classCount" aria-live="polite"></p>
+<div class="class-grid" id="classGrid"></div>
+<p class="class-empty" id="classEmpty" hidden>No classes match your filters.</p>
 </section></main>
 <footer class="site-footer"><div class="footer-brand"><strong>NITREL</strong><span>EDUCATIONAL INSTITUTE</span></div><p>Education • Knowledge • Success</p><small>© <span id="year"></span> NITREL Educational Institute. All Rights Reserved.</small></footer>
 <script src="script.js"></script>
+<script src="scriptC.js"></script>
 </body></html>

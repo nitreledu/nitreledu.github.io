@@ -5,7 +5,7 @@
 
   // photo: '' => default avatar | cover: '' => default sample cover
   const TEACHERS = [
-    { name: 'Mr. Nuran Nethsara', photo: '', cover: '',
+    { name: 'Mr. Nuran Nethsara', photo: 'IMG/Teachers/T0001.png', cover: '',
       about: 'Experienced ICT teacher with over 1 years of teaching O/L students.',
       classes: [
         { grade: '6', subject: 'ICT', medium: 'Sinhala', time: 'Sun 1:00 - 3-00 PM' },
@@ -40,8 +40,9 @@
 
   // default avatar (inline SVG, no extra file needed)
   const DEFAULT_AVATAR = 'data:image/svg+xml;utf8,' + encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#e2e8f0"/>' +
-    '<circle cx="50" cy="38" r="18" fill="#94a3b8"/><path d="M14 100c0-24 16-38 36-38s36 14 36 38z" fill="#94a3b8"/></svg>');
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 130">' +
+      '<circle cx="50" cy="34" r="22" fill="#cbd5e1"/>' +
+        '<path d="M6 130c0-34 20-54 44-54s44 20 44 54z" fill="#cbd5e1"/></svg>');
 
   const esc = s => String(s).replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -106,6 +107,12 @@
     fGrade.value = fSubject.value = fMedium.value = '';
     render();
   });
+
+  // pre-select filters from the URL, e.g. teachers.html?subject=ICT
+  const q = new URLSearchParams(location.search);
+  if (q.get('subject')) fSubject.value = q.get('subject');
+  if (q.get('grade'))   fGrade.value   = q.get('grade');
+  if (q.get('medium'))  fMedium.value  = q.get('medium');
 
   render();
 })();
